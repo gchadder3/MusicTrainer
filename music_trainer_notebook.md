@@ -14,3 +14,12 @@ https://github.com/gchadder3/MusicTrainer
 I want to incorporate all of the material that was in this directory into the new repo:
 C:\Users\gchad\Documents\Music Python Code
 
+Okay!  I've got that initial repo set up, both locally and remotely on GitHub.  MusicTrainer has this notebook: music_trainer_notebook.txt.  It has a skeletal README.md, and it has a directory called 
+orig_jan2026_project
+which contains all of the material from
+C:\Users\gchad\Documents\Music Python Code
+
+I'm going to migrate this notebook to Markdown, on the recommendation of Copilot.
+
+
+Now... Let's begin with a little history of the Music Python Code project.  I have been a musician for many years, but ...
