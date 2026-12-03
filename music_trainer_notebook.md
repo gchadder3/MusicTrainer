@@ -1,8 +1,8 @@
-Music Training Project Notebook
+# Music Training Project Notebook
 
-[[December, 2026]]
+## December, 2026
 
-[12/2/26, Wednesday]
+### 12/2/26, Wednesday
 
 I'm now going to now pick up a project I started at the beginning of this year in January in order to use it as a training exercise and a portfolio example of doing AI-assisted software development.  There's a lot to go over here on my first day of setup and note-taking.
 
@@ -23,3 +23,6 @@ I'm going to migrate this notebook to Markdown, on the recommendation of Copilot
 
 
 Now... Let's begin with a little history of the Music Python Code project.  I have been a musician for many years, but ...
+
+
+### 12/3/26, Thursday
