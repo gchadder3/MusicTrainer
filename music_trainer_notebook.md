@@ -218,7 +218,11 @@ As formulated today by Copilot:
 
 ----
 
-Okay, I think it's high time that I push all of the changes I've made to the project repo.  That means commit everything and pushing to GitHub.
+Okay, I think it's high time that I push all of the changes I've made to the project repo.  That means committing everything and pushing to GitHub.
+
+Alright, that's pushed.  The notebook looks really nice in GitHub with the Markdown!
+
+I'm going to do another commit.  Besides this notebook change, I've added stuff to .gitignore.  I now know how to use VS Code to do the Git work.  It's actually a pretty intuitive interface.
 
 
 

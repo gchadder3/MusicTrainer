@@ -1,1 +1,9 @@
+# Python bytecode
+*.pyc
+__pycache__/
+
+# VS Code
+.vscode/
+
+# Other Documentation (e.g. Word file)
 project_reference/
